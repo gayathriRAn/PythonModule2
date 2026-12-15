@@ -13,7 +13,8 @@ To write a Python program that defines a function which accepts two values and r
 ## 🧾 Program
 
 Add code Here
-```def result(a,b):
+```
+def result(a,b):
    c=a%b
    print(c)
 
@@ -23,7 +24,8 @@ result(a,b)
 ```
 
 ## Output
-```enter: 4
+```
+enter: 4
 enter: 2
 0
 ```
