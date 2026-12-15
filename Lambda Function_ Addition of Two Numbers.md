@@ -10,15 +10,18 @@ To write a Python program that defines a **lambda function** which takes two arg
 
 ## 🧾 Program
 Add code here
-'''a=int(input('enter:'))
+```
+a=int(input('enter:'))
 b=int(input('enter"'))
 add=lambda a,b:a+b
-print(add(a,b))'''
+print(add(a,b))
+```
 
 ## Output
+```
 enter: 2
 enter: 3
 5
-
+```
 ## Result
 lambda is a anonymous function
